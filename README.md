@@ -1,0 +1,1 @@
+There's no one way to proceed with things, but I am trying my best in trying to shape what this will become. I think I should just focus on the beginning of things and then proceed from there. The actual design will be there in the end, but it doesn't have to be here right now. Let's keep things simple for now. 
