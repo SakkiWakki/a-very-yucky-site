@@ -1,0 +1,7 @@
+# AI tool dirs (only use Claude, but lmao)
+.claude
+.codex
+
+# the slop folder: anything that doesn't belong in the repo proper
+# system-specific tooling, plus AI code samples I keep for learning/reference
+slop/
